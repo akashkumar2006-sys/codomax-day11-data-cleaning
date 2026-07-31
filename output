@@ -1,0 +1,33 @@
+============================================================
+     DATA CLEANING & PREPROCESSING - DAY 11
+============================================================
+
+Original Dataset
+
+     Name   Age Department Salary
+0   Akash 20.0 AIML 45000
+1   Rahul NaN CSE 52000
+2   Priya 22.0 IT NaN
+3   Neha 21.0 ECE 48000
+4   Aman 23.0 AIML 55000
+5   Sneha NaN IT 50000
+
+Missing Values
+
+Age        2
+Department 0
+Salary     1
+
+Cleaned Dataset
+
+     Name Age Department Salary
+...
+
+Average Salary: 50000.00
+Highest Salary: 55000
+Lowest Salary: 45000
+
+Cleaned dataset saved successfully.
+
+Program Executed Successfully ✅
+============================================================
